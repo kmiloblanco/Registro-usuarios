@@ -1,0 +1,24 @@
+.tabla-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-personas {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    min-width: 800px;
+}
+
+.tabla-personas th,
+.tabla-personas td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabla-personas th {
+    background-color: #5c00cc;
+    color: white;
+}

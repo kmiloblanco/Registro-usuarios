@@ -1,0 +1,532 @@
+[
+  {
+    "nombre": "Alejandra Gómez",
+    "edad": 30,
+    "email": "alejandro.gomez@example.com",
+    "tel": "+341234567890",
+    "profesion": "Ingeniero",
+    "direccion": "Calle Falsa 123",
+    "pais": "España",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "María Fernández",
+    "edad": 25,
+    "email": "maria.fernandez@example.com",
+    "tel": "+521234567891",
+    "profesion": "Médico",
+    "direccion": "Avenida Siempre Viva 456",
+    "pais": "México",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Juan Pérez",
+    "edad": 28,
+    "email": "juan.perez@example.com",
+    "tel": "+541234567892",
+    "profesion": "Profesor",
+    "direccion": "Boulevard Central 789",
+    "pais": "Argentina",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Laura Martínez",
+    "edad": 34,
+    "email": "laura.martinez@example.com",
+    "tel": "+561234567893",
+    "profesion": "Diseñador",
+    "direccion": "Calle Luna 101",
+    "pais": "Chile",
+    "estado_civil": "Divorciado"
+  },
+  {
+    "nombre": "Carlos Rodríguez",
+    "edad": 22,
+    "email": "carlos.rodriguez@example.com",
+    "tel": "+571234567894",
+    "profesion": "Abogado",
+    "direccion": "Avenida Sol 202",
+    "pais": "Colombia",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Sofía López",
+    "edad": 29,
+    "email": "sofia.lopez@example.com",
+    "tel": "+511234567895",
+    "profesion": "Contador",
+    "direccion": "Calle Estrella 303",
+    "pais": "Perú",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Andrés Ramírez",
+    "edad": 31,
+    "email": "andres.ramirez@example.com",
+    "tel": "+582123456789",
+    "profesion": "Arquitecto",
+    "direccion": "Boulevard Mar 404",
+    "pais": "Venezuela",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Valentina Torres",
+    "edad": 27,
+    "email": "valentina.torres@example.com",
+    "tel": "+598123456780",
+    "profesion": "Enfermero",
+    "direccion": "Avenida Río 505",
+    "pais": "Uruguay",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Diego Morales",
+    "edad": 35,
+    "email": "diego.morales@example.com",
+    "tel": "+591234567897",
+    "profesion": "Programador",
+    "direccion": "Calle Montaña 606",
+    "pais": "Bolivia",
+    "estado_civil": "Viudo"
+  },
+  {
+    "nombre": "Camila Vargas",
+    "edad": 26,
+    "email": "camila.vargas@example.com",
+    "tel": "+593123456789",
+    "profesion": "Marketing",
+    "direccion": "Boulevard Valle 707",
+    "pais": "Ecuador",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Fernando Castillo",
+    "edad": 33,
+    "email": "fernando.castillo@example.com",
+    "tel": "+341234567891",
+    "profesion": "Ingeniero",
+    "direccion": "Calle Real 12",
+    "pais": "España",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Isabel Morales",
+    "edad": 29,
+    "email": "isabel.morales@example.com",
+    "tel": "+521234567892",
+    "profesion": "Médico",
+    "direccion": "Avenida Libertad 34",
+    "pais": "México",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Miguel Torres",
+    "edad": 27,
+    "email": "miguel.torres@example.com",
+    "tel": "+541234567893",
+    "profesion": "Profesor",
+    "direccion": "Callejón Verde 56",
+    "pais": "Argentina",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Natalia Ruiz",
+    "edad": 31,
+    "email": "natalia.ruiz@example.com",
+    "tel": "+561234567894",
+    "profesion": "Diseñador",
+    "direccion": "Plaza Mayor 78",
+    "pais": "Chile",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Ricardo Jiménez",
+    "edad": 28,
+    "email": "ricardo.jimenez@example.com",
+    "tel": "+571234567895",
+    "profesion": "Abogado",
+    "direccion": "Pasaje Luna 90",
+    "pais": "Colombia",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Elena Vargas",
+    "edad": 34,
+    "email": "elena.vargas@example.com",
+    "tel": "+511234567896",
+    "profesion": "Contador",
+    "direccion": "Avenida Sol 123",
+    "pais": "Perú",
+    "estado_civil": "Divorciado"
+  },
+  {
+    "nombre": "Javier Mendoza",
+    "edad": 26,
+    "email": "javier.mendoza@example.com",
+    "tel": "+582123456780",
+    "profesion": "Arquitecto",
+    "direccion": "Boulevard Mar 345",
+    "pais": "Venezuela",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Paula Castillo",
+    "edad": 29,
+    "email": "paula.castillo@example.com",
+    "tel": "+598123456781",
+    "profesion": "Enfermero",
+    "direccion": "Avenida Río 678",
+    "pais": "Uruguay",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Santiago Herrera",
+    "edad": 32,
+    "email": "santiago.herrera@example.com",
+    "tel": "+591234567899",
+    "profesion": "Programador",
+    "direccion": "Calle Montaña 987",
+    "pais": "Bolivia",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Lucía Romero",
+    "edad": 27,
+    "email": "lucia.romero@example.com",
+    "tel": "+593123456780",
+    "profesion": "Marketing",
+    "direccion": "Boulevard Valle 456",
+    "pais": "Ecuador",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Diego Vega",
+    "edad": 31,
+    "email": "diego.vega@example.com",
+    "tel": "+341234567892",
+    "profesion": "Ingeniero",
+    "direccion": "Calle Real 15",
+    "pais": "España",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Claudia Rivas",
+    "edad": 28,
+    "email": "claudia.rivas@example.com",
+    "tel": "+521234567893",
+    "profesion": "Médico",
+    "direccion": "Avenida Libertad 37",
+    "pais": "México",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Juan Carlos Medina",
+    "edad": 33,
+    "email": "juan.c.medina@example.com",
+    "tel": "+541234567894",
+    "profesion": "Profesor",
+    "direccion": "Callejón Verde 59",
+    "pais": "Argentina",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Mariana Soto",
+    "edad": 26,
+    "email": "mariana.soto@example.com",
+    "tel": "+561234567895",
+    "profesion": "Diseñador",
+    "direccion": "Plaza Mayor 81",
+    "pais": "Chile",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Pedro Ramos",
+    "edad": 29,
+    "email": "pedro.ramos@example.com",
+    "tel": "+571234567896",
+    "profesion": "Abogado",
+    "direccion": "Pasaje Luna 93",
+    "pais": "Colombia",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Sofía Morales",
+    "edad": 34,
+    "email": "sofia.morales@example.com",
+    "tel": "+511234567897",
+    "profesion": "Contador",
+    "direccion": "Avenida Sol 126",
+    "pais": "Perú",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Jorge Castillo",
+    "edad": 28,
+    "email": "jorge.castillo@example.com",
+    "tel": "+582123456781",
+    "profesion": "Arquitecto",
+    "direccion": "Boulevard Mar 348",
+    "pais": "Venezuela",
+    "estado_civil": "Divorciado"
+  },
+  {
+    "nombre": "Camila Navarro",
+    "edad": 27,
+    "email": "camila.navarro@example.com",
+    "tel": "+598123456782",
+    "profesion": "Enfermero",
+    "direccion": "Avenida Río 681",
+    "pais": "Uruguay",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "José Luis Rojas",
+    "edad": 35,
+    "email": "josel.rojas@example.com",
+    "tel": "+591234567800",
+    "profesion": "Programador",
+    "direccion": "Calle Montaña 990",
+    "pais": "Bolivia",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Natalia Castillo",
+    "edad": 26,
+    "email": "natalia.castillo@example.com",
+    "tel": "+593123456781",
+    "profesion": "Marketing",
+    "direccion": "Boulevard Valle 459",
+    "pais": "Ecuador",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Luis Sánchez",
+    "edad": 31,
+    "email": "luis.sanchez@example.com",
+    "tel": "+341234567893",
+    "profesion": "Ingeniero",
+    "direccion": "Calle Real 18",
+    "pais": "España",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Ana Ruiz",
+    "edad": 24,
+    "email": "ana.ruiz@example.com",
+    "tel": "+521234567894",
+    "profesion": "Médico",
+    "direccion": "Avenida Libertad 40",
+    "pais": "México",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Víctor Hernández",
+    "edad": 29,
+    "email": "victor.hernandez@example.com",
+    "tel": "+541234567895",
+    "profesion": "Profesor",
+    "direccion": "Callejón Verde 62",
+    "pais": "Argentina",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Gabriela Mendoza",
+    "edad": 33,
+    "email": "gabriela.mendoza@example.com",
+    "tel": "+561234567896",
+    "profesion": "Diseñador",
+    "direccion": "Plaza Mayor 84",
+    "pais": "Chile",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Marco Díaz",
+    "edad": 28,
+    "email": "marco.diaz@example.com",
+    "tel": "+571234567897",
+    "profesion": "Abogado",
+    "direccion": "Pasaje Luna 96",
+    "pais": "Colombia",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Natalia Acosta",
+    "edad": 31,
+    "email": "natalia.acosta@example.com",
+    "tel": "+511234567898",
+    "profesion": "Contador",
+    "direccion": "Avenida Sol 129",
+    "pais": "Perú",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Héctor Blanco",
+    "edad": 27,
+    "email": "hector.blanco@example.com",
+    "tel": "+582123456782",
+    "profesion": "Arquitecto",
+    "direccion": "Boulevard Mar 351",
+    "pais": "Venezuela",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Daniela Moreno",
+    "edad": 26,
+    "email": "daniela.moreno@example.com",
+    "tel": "+598123456783",
+    "profesion": "Enfermero",
+    "direccion": "Avenida Río 684",
+    "pais": "Uruguay",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Raúl Torres",
+    "edad": 35,
+    "email": "raul.torres@example.com",
+    "tel": "+591234567801",
+    "profesion": "Programador",
+    "direccion": "Calle Montaña 993",
+    "pais": "Bolivia",
+    "estado_civil": "Viudo"
+  },
+  {
+    "nombre": "Paola Estrada",
+    "edad": 27,
+    "email": "paola.estrada@example.com",
+    "tel": "+593123456782",
+    "profesion": "Marketing",
+    "direccion": "Boulevard Valle 462",
+    "pais": "Ecuador",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Ricardo Salinas",
+    "edad": 31,
+    "email": "ricardo.salinas@example.com",
+    "tel": "+341234567894",
+    "profesion": "Ingeniero",
+    "direccion": "Calle Real 21",
+    "pais": "España",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Claudia Pérez",
+    "edad": 25,
+    "email": "claudia.perez@example.com",
+    "tel": "+521234567895",
+    "profesion": "Médico",
+    "direccion": "Avenida Libertad 43",
+    "pais": "México",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Javier Ortiz",
+    "edad": 29,
+    "email": "javier.ortiz@example.com",
+    "tel": "+541234567896",
+    "profesion": "Profesor",
+    "direccion": "Callejón Verde 65",
+    "pais": "Argentina",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Marta Castro",
+    "edad": 34,
+    "email": "marta.castro@example.com",
+    "tel": "+561234567897",
+    "profesion": "Diseñador",
+    "direccion": "Plaza Mayor 87",
+    "pais": "Chile",
+    "estado_civil": "Divorciado"
+  },
+  {
+    "nombre": "Pablo Jiménez",
+    "edad": 22,
+    "email": "pablo.jimenez@example.com",
+    "tel": "+571234567898",
+    "profesion": "Abogado",
+    "direccion": "Pasaje Luna 99",
+    "pais": "Colombia",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Sofía Salazar",
+    "edad": 29,
+    "email": "sofia.salazar@example.com",
+    "tel": "+511234567899",
+    "profesion": "Contador",
+    "direccion": "Avenida Sol 132",
+    "pais": "Perú",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Diego Navarro",
+    "edad": 31,
+    "email": "diego.navarro@example.com",
+    "tel": "+582123456783",
+    "profesion": "Arquitecto",
+    "direccion": "Boulevard Mar 354",
+    "pais": "Venezuela",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Valentina Medina",
+    "edad": 27,
+    "email": "valentina.medina@example.com",
+    "tel": "+598123456784",
+    "profesion": "Enfermero",
+    "direccion": "Avenida Río 687",
+    "pais": "Uruguay",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Jorge López",
+    "edad": 35,
+    "email": "jorge.lopez@example.com",
+    "tel": "+591234567802",
+    "profesion": "Programador",
+    "direccion": "Calle Montaña 996",
+    "pais": "Bolivia",
+    "estado_civil": "Viudo"
+  },
+  {
+    "nombre": "Andrea Reyes",
+    "edad": 26,
+    "email": "andrea.reyes@example.com",
+    "tel": "+593123456783",
+    "profesion": "Marketing",
+    "direccion": "Boulevard Valle 465",
+    "pais": "Ecuador",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Luis Herrera",
+    "edad": 30,
+    "email": "luis.herrera@example.com",
+    "tel": "+341234567895",
+    "profesion": "Ingeniero",
+    "direccion": "Calle Real 24",
+    "pais": "España",
+    "estado_civil": "Soltero"
+  },
+  {
+    "nombre": "Carla Mendoza",
+    "edad": 24,
+    "email": "carla.mendoza@example.com",
+    "tel": "+521234567896",
+    "profesion": "Médico",
+    "direccion": "Avenida Libertad 46",
+    "pais": "México",
+    "estado_civil": "Casado"
+  },
+  {
+    "nombre": "Miguel Ángel Ruiz",
+    "edad": 29,
+    "email": "miguel.ruiz@example.com",
+    "tel": "+541234567897",
+    "profesion": "Profesor",
+    "direccion": "Callejón Verde 68",
+    "pais": "Argentina",
+    "estado_civil": "Soltero"
+  }
+]
